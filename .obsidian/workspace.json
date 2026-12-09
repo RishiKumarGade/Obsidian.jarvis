@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "f72af60c30546224",
+        "id": "37d563e8e4965f95",
         "type": "tabs",
         "children": [
           {
-            "id": "79bf42df540e690a",
+            "id": "6b87976f5a5b8d63",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -179,8 +179,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "79bf42df540e690a",
+  "active": "6b87976f5a5b8d63",
   "lastOpenFiles": [
+    "2026-12-09.md",
+    "Untitled 1.base",
+    "Untitled.base",
     "Untitled.canvas",
     "Tasks.md",
     "Tag Reference.md",
@@ -213,9 +216,6 @@
     "Calendar",
     "Atlas/AI/Learn/roadmaps/AI Roadmap by Perplexity.md",
     "Atlas/AI/Learn/roadmaps/AI Roadmap by Gemini.md",
-    "Atlas/AI/Learn/roadmaps/AI Roadmap by Deepseek.md",
-    "Atlas/AI/Learn/roadmaps",
-    "Atlas/Projects/Git CTF",
-    "Atlas/Projects/Aether"
+    "Atlas/AI/Learn/roadmaps"
   ]
 }
